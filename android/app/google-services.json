@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531407801698",
+    "project_id": "mangastock-provider",
+    "storage_bucket": "mangastock-provider.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531407801698:android:1463b161cb8400e92a303b",
+        "android_client_info": {
+          "package_name": "com.donqlo.mangastock_provider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZcRW6YPFxPhDJJBx_Z2VL98oQqL1NsHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
